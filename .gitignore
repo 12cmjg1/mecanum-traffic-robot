@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.o
+*.d
+*.crf
+*.axf
+*.map
+*.lnp
+*.build_log.htm
+*.uvgui.*
+OBJ/
+Objects/
+Listings/
+.env
+.venv*/

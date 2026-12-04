@@ -1,0 +1,11 @@
+{
+  "counts": {
+    "red_light": 97,
+    "green_light": 108
+  },
+  "total": 205,
+  "decode_failures": 0,
+  "jpeg_warning_images": 4,
+  "labelled_images": 0,
+  "trained_model": false
+}
