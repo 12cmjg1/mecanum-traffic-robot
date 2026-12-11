@@ -1,0 +1,46 @@
+{
+  "targets": {
+    "1": 129,
+    "3": 92,
+    "0": 10,
+    "2": 55,
+    "4": 110
+  },
+  "located": {
+    "1": 127,
+    "3": 91,
+    "0": 10,
+    "2": 52,
+    "4": 110
+  },
+  "correct": {
+    "1": 113,
+    "3": 59,
+    "0": 10,
+    "2": 47,
+    "4": 102
+  },
+  "wrong_outputs": {
+    "forward_right": 1,
+    "stop": 4
+  },
+  "total_targets": 396,
+  "total_correct": 331,
+  "wrong_frames": 5,
+  "frames": 390,
+  "templates": {
+    "forward_left": 6,
+    "forward_right": 4,
+    "stop": 4,
+    "yield": 6,
+    "straight": 2
+  },
+  "drawing_test": "sign box and text passed",
+  "uart_test": "15 bytes and XOR passed",
+  "horizontal_bar_test": {
+    "edges": 3,
+    "packed_size": 1536,
+    "stop_bit": false
+  },
+  "note": "Desktop grayscale connected-components approximation on same development recordings and repaired labels; no hardware run; no full road/red-green accuracy evaluation."
+}

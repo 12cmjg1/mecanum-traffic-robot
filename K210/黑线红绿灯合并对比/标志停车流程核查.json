@@ -1,0 +1,14 @@
+{
+  "pause_ticks": 50,
+  "pause_seconds": 0.5,
+  "turn_approach_m": 0.1,
+  "checks": [
+    "confirmation locks task before pause",
+    "pause stops motors before dispatch",
+    "safety holds take priority",
+    "both turns advance 10cm before 90deg turn",
+    "turn completion returns to following",
+    "OLED state table length matches enum"
+  ],
+  "verification": "Source structural checks only; firmware not compiled or run."
+}

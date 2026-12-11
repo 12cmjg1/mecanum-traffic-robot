@@ -1,0 +1,35 @@
+{
+  "total_images": 440,
+  "labelled_images": 435,
+  "objects": {
+    "forward_left": 111,
+    "forward_right": 114,
+    "yield": 104,
+    "stop": 106
+  },
+  "images_per_class": {
+    "forward_left": 111,
+    "forward_right": 114,
+    "yield": 104,
+    "stop": 106
+  },
+  "empty_images": [
+    "session_000007_frame_000113.jpg",
+    "session_000007_frame_000115.jpg",
+    "session_000007_frame_000112.jpg",
+    "session_000007_frame_000114.jpg",
+    "session_000007_frame_000116.jpg"
+  ],
+  "changed_label_files": 135,
+  "session_class_mismatches": [],
+  "sources": [
+    "D:\\Documents\\个人资料\\方案设计与作业提交\\自动化实训\\最终设计\\K210\\五标志预标注_20261204\\双人标注分工\\A_本地标注\\output\\20261204_162800_618138_return.zip",
+    "D:\\Documents\\xwechat_files\\wxid_eavrfwxy49o422_4d7f\\msg\\file\\2026-12\\20261204_163154_647454_return.zip"
+  ],
+  "manual_corrections": [
+    {
+      "image": "session_000009_frame_000086.jpg",
+      "action": "Added missing yield annotation after visual review"
+    }
+  ]
+}

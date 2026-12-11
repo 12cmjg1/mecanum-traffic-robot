@@ -1,0 +1,54 @@
+{
+  "frames": 594,
+  "methods": {
+    "original": {
+      "targets": {
+        "RED": 257,
+        "GREEN": 281
+      },
+      "matched": {
+        "RED": 250,
+        "GREEN": 264
+      },
+      "wrong": 29,
+      "detected": 543
+    },
+    "received": {
+      "targets": {
+        "RED": 257,
+        "GREEN": 281
+      },
+      "matched": {
+        "RED": 242,
+        "GREEN": 258
+      },
+      "wrong": 2,
+      "detected": 502
+    },
+    "combined": {
+      "targets": {
+        "RED": 257,
+        "GREEN": 281
+      },
+      "matched": {
+        "RED": 254,
+        "GREEN": 269
+      },
+      "wrong": 29,
+      "detected": 552
+    },
+    "green_fallback": {
+      "targets": {
+        "RED": 257,
+        "GREEN": 281
+      },
+      "matched": {
+        "RED": 242,
+        "GREEN": 269
+      },
+      "wrong": 17,
+      "detected": 528
+    }
+  },
+  "note": "Desktop LAB/component approximation against existing labels. Single-frame raw recognition only; no temporal tracking or hardware timing. Annotation quality affects results."
+}

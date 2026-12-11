@@ -1,0 +1,35 @@
+{
+  "total_jpg": 1876,
+  "kept": {
+    "forward_left": 208,
+    "forward_right": 229,
+    "yield": 158,
+    "stop": 196,
+    "straight": 115
+  },
+  "review": {
+    "forward_left": 67,
+    "forward_right": 56,
+    "yield": 111,
+    "stop": 75,
+    "straight": 57
+  },
+  "status": {
+    "excluded": 604,
+    "kept": 906,
+    "review": 366
+  },
+  "reasons": {
+    "not_five_sign_classes": 594,
+    "previous_manual_target_verified": 429,
+    "jpeg_decode_warning": 3,
+    "previously_confirmed_occluded_target": 5,
+    "target_near_image_edge": 26,
+    "clear_target_candidate": 477,
+    "target_not_confident": 286,
+    "possible_multiple_signs": 40,
+    "target_blur": 1,
+    "dark_or_low_contrast": 5,
+    "exact_duplicate_of:traffic_recordings/sessions/session_000013/images/frame_000149.jpg": 10
+  }
+}

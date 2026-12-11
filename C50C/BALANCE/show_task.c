@@ -246,7 +246,7 @@ static void oled_hw3_show(void)
     }
     else if(last[0])
     {
-        oled_status_line(32,(const u8 *)"RUN / LAST STOP");
+        oled_status_line(32,Hw3_GetStateText());
         oled_status_line(48,oled_reason_detail(last));
     }
     else

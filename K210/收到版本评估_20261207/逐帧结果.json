@@ -1,0 +1,4976 @@
+[
+  {
+    "image": "session_000011_frame_000001.jpg",
+    "winner": [
+      "forward_right",
+      [
+        118,
+        94,
+        98,
+        57
+      ],
+      0.956140350877193
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000002.jpg",
+    "winner": [
+      "forward_right",
+      [
+        118,
+        94,
+        97,
+        56
+      ],
+      0.9583333333333334
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000003.jpg",
+    "winner": [
+      "forward_right",
+      [
+        116,
+        91,
+        99,
+        56
+      ],
+      0.956140350877193
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000004.jpg",
+    "winner": [
+      "forward_right",
+      [
+        107,
+        88,
+        100,
+        57
+      ],
+      0.956140350877193
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000005.jpg",
+    "winner": [
+      "forward_right",
+      [
+        96,
+        93,
+        100,
+        56
+      ],
+      0.9210526315789473
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000006.jpg",
+    "winner": [
+      "forward_right",
+      [
+        94,
+        95,
+        101,
+        60
+      ],
+      0.9013157894736842
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000007.jpg",
+    "winner": [
+      "forward_right",
+      [
+        115,
+        111,
+        101,
+        61
+      ],
+      0.8793859649122807
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000008.jpg",
+    "winner": [
+      "forward_right",
+      [
+        141,
+        112,
+        118,
+        71
+      ],
+      0.8991228070175439
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000009.jpg",
+    "winner": [
+      "forward_right",
+      [
+        168,
+        115,
+        107,
+        66
+      ],
+      0.8421052631578947
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000010.jpg",
+    "winner": [
+      "forward_right",
+      [
+        179,
+        111,
+        109,
+        66
+      ],
+      0.8421052631578947
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000011.jpg",
+    "winner": [
+      "forward_right",
+      [
+        177,
+        100,
+        109,
+        66
+      ],
+      0.8399122807017544
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000012.jpg",
+    "winner": [
+      "forward_right",
+      [
+        174,
+        99,
+        108,
+        66
+      ],
+      0.8442982456140351
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000013.jpg",
+    "winner": [
+      "forward_right",
+      [
+        168,
+        95,
+        106,
+        65
+      ],
+      0.8706140350877193
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000014.jpg",
+    "winner": [
+      "forward_right",
+      [
+        164,
+        86,
+        103,
+        65
+      ],
+      0.8837719298245614
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000015.jpg",
+    "winner": [
+      "forward_right",
+      [
+        143,
+        87,
+        115,
+        72
+      ],
+      0.8991228070175439
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000016.jpg",
+    "winner": [
+      "forward_right",
+      [
+        130,
+        99,
+        102,
+        66
+      ],
+      0.9364035087719298
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000017.jpg",
+    "winner": [
+      "forward_right",
+      [
+        118,
+        99,
+        100,
+        68
+      ],
+      0.9517543859649122
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000018.jpg",
+    "winner": [
+      "forward_right",
+      [
+        106,
+        94,
+        101,
+        68
+      ],
+      0.9671052631578947
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000019.jpg",
+    "winner": [
+      "forward_right",
+      [
+        98,
+        92,
+        100,
+        68
+      ],
+      0.9736842105263158
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000020.jpg",
+    "winner": [
+      "forward_right",
+      [
+        93,
+        85,
+        100,
+        68
+      ],
+      0.9605263157894737
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000021.jpg",
+    "winner": [
+      "forward_right",
+      [
+        84,
+        88,
+        102,
+        70
+      ],
+      0.9692982456140351
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000022.jpg",
+    "winner": [
+      "forward_right",
+      [
+        84,
+        82,
+        106,
+        73
+      ],
+      0.9429824561403509
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000023.jpg",
+    "winner": [
+      "forward_right",
+      [
+        91,
+        74,
+        108,
+        77
+      ],
+      0.9122807017543859
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000024.jpg",
+    "winner": [
+      "forward_right",
+      [
+        85,
+        80,
+        121,
+        85
+      ],
+      0.9057017543859649
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000025.jpg",
+    "winner": [
+      "forward_right",
+      [
+        96,
+        79,
+        108,
+        76
+      ],
+      0.8706140350877193
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000026.jpg",
+    "winner": [
+      "forward_right",
+      [
+        79,
+        61,
+        121,
+        87
+      ],
+      0.8903508771929824
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000027.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000028.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000029.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000030.jpg",
+    "winner": [
+      "forward_right",
+      [
+        74,
+        168,
+        113,
+        72
+      ],
+      0.8201754385964912
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000031.jpg",
+    "winner": [
+      "forward_right",
+      [
+        88,
+        148,
+        102,
+        74
+      ],
+      0.9298245614035088
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000032.jpg",
+    "winner": [
+      "forward_right",
+      [
+        96,
+        131,
+        99,
+        68
+      ],
+      0.9407894736842105
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000033.jpg",
+    "winner": [
+      "forward_right",
+      [
+        102,
+        112,
+        98,
+        68
+      ],
+      0.9802631578947368
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000034.jpg",
+    "winner": [
+      "forward_right",
+      [
+        113,
+        99,
+        97,
+        65
+      ],
+      0.956140350877193
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000035.jpg",
+    "winner": [
+      "forward_right",
+      [
+        123,
+        75,
+        97,
+        64
+      ],
+      1.0
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000036.jpg",
+    "winner": [
+      "forward_right",
+      [
+        121,
+        49,
+        107,
+        69
+      ],
+      0.9780701754385965
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000037.jpg",
+    "winner": [
+      "forward_right",
+      [
+        118,
+        31,
+        106,
+        72
+      ],
+      0.9583333333333334
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000038.jpg",
+    "winner": [
+      "forward_right",
+      [
+        105,
+        32,
+        106,
+        72
+      ],
+      0.9407894736842105
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000039.jpg",
+    "winner": [
+      "forward_right",
+      [
+        99,
+        32,
+        106,
+        73
+      ],
+      0.9320175438596491
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000040.jpg",
+    "winner": [
+      "forward_right",
+      [
+        86,
+        26,
+        108,
+        74
+      ],
+      0.9298245614035088
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000041.jpg",
+    "winner": [
+      "forward_right",
+      [
+        71,
+        25,
+        98,
+        68
+      ],
+      0.9298245614035088
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000042.jpg",
+    "winner": [
+      "forward_right",
+      [
+        46,
+        29,
+        100,
+        69
+      ],
+      0.9122807017543859
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000043.jpg",
+    "winner": [
+      "forward_right",
+      [
+        26,
+        38,
+        104,
+        72
+      ],
+      0.8991228070175439
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000044.jpg",
+    "winner": [
+      "forward_right",
+      [
+        14,
+        47,
+        107,
+        73
+      ],
+      0.9013157894736842
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000046.jpg",
+    "winner": [
+      "forward_right",
+      [
+        0,
+        85,
+        107,
+        81
+      ],
+      0.8771929824561403
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000047.jpg",
+    "winner": [
+      "forward_right",
+      [
+        0,
+        102,
+        107,
+        82
+      ],
+      0.8267543859649122
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000048.jpg",
+    "winner": [
+      "forward_right",
+      [
+        0,
+        115,
+        112,
+        83
+      ],
+      0.8421052631578947
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000049.jpg",
+    "winner": [
+      "forward_right",
+      [
+        16,
+        110,
+        122,
+        87
+      ],
+      0.8771929824561403
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000050.jpg",
+    "winner": [
+      "forward_right",
+      [
+        31,
+        113,
+        125,
+        91
+      ],
+      0.8706140350877193
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000051.jpg",
+    "winner": [
+      "forward_right",
+      [
+        48,
+        115,
+        128,
+        95
+      ],
+      0.8991228070175439
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000052.jpg",
+    "winner": [
+      "forward_right",
+      [
+        80,
+        124,
+        128,
+        97
+      ],
+      0.9122807017543859
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000053.jpg",
+    "winner": [
+      "forward_right",
+      [
+        121,
+        128,
+        131,
+        100
+      ],
+      0.9078947368421053
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000054.jpg",
+    "winner": [
+      "forward_right",
+      [
+        139,
+        128,
+        131,
+        95
+      ],
+      0.8793859649122807
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000055.jpg",
+    "winner": [
+      "forward_right",
+      [
+        164,
+        87,
+        128,
+        90
+      ],
+      0.8881578947368421
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000056.jpg",
+    "winner": [
+      "forward_right",
+      [
+        159,
+        76,
+        118,
+        84
+      ],
+      0.8728070175438597
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000057.jpg",
+    "winner": [
+      "forward_right",
+      [
+        147,
+        62,
+        115,
+        80
+      ],
+      0.9144736842105263
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000058.jpg",
+    "winner": [
+      "forward_right",
+      [
+        140,
+        52,
+        125,
+        86
+      ],
+      0.8881578947368421
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000059.jpg",
+    "winner": [
+      "forward_right",
+      [
+        135,
+        51,
+        121,
+        81
+      ],
+      0.9078947368421053
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000060.jpg",
+    "winner": [
+      "forward_right",
+      [
+        134,
+        18,
+        108,
+        69
+      ],
+      0.9100877192982456
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000061.jpg",
+    "winner": [
+      "forward_right",
+      [
+        130,
+        0,
+        106,
+        64
+      ],
+      0.8662280701754386
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000062.jpg",
+    "winner": [
+      "forward_right",
+      [
+        114,
+        0,
+        105,
+        68
+      ],
+      0.9166666666666666
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000064.jpg",
+    "winner": [
+      "forward_right",
+      [
+        110,
+        21,
+        98,
+        56
+      ],
+      0.9451754385964912
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000065.jpg",
+    "winner": [
+      "forward_right",
+      [
+        112,
+        33,
+        104,
+        58
+      ],
+      0.9627192982456141
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000066.jpg",
+    "winner": [
+      "forward_right",
+      [
+        119,
+        32,
+        100,
+        51
+      ],
+      0.9649122807017544
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000067.jpg",
+    "winner": [
+      "forward_right",
+      [
+        123,
+        27,
+        88,
+        42
+      ],
+      0.9495614035087719
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000070.jpg",
+    "winner": [
+      "forward_right",
+      [
+        107,
+        44,
+        86,
+        38
+      ],
+      0.9473684210526315
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000071.jpg",
+    "winner": [
+      "forward_right",
+      [
+        108,
+        29,
+        86,
+        39
+      ],
+      0.9605263157894737
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000072.jpg",
+    "winner": [
+      "forward_right",
+      [
+        108,
+        19,
+        87,
+        38
+      ],
+      0.9342105263157895
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000073.jpg",
+    "winner": [
+      "forward_right",
+      [
+        103,
+        16,
+        92,
+        43
+      ],
+      0.918859649122807
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000074.jpg",
+    "winner": [
+      "forward_right",
+      [
+        83,
+        12,
+        100,
+        48
+      ],
+      0.9100877192982456
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000075.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000076.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000077.jpg",
+    "winner": [
+      "forward_right",
+      [
+        30,
+        0,
+        120,
+        37
+      ],
+      0.793859649122807
+    ],
+    "wrong": true
+  },
+  {
+    "image": "session_000011_frame_000078.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000079.jpg",
+    "winner": [
+      "forward_right",
+      [
+        11,
+        74,
+        119,
+        80
+      ],
+      0.8179824561403509
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000080.jpg",
+    "winner": [
+      "forward_right",
+      [
+        53,
+        92,
+        111,
+        78
+      ],
+      0.9144736842105263
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000081.jpg",
+    "winner": [
+      "forward_right",
+      [
+        108,
+        68,
+        133,
+        90
+      ],
+      0.9495614035087719
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000082.jpg",
+    "winner": [
+      "forward_right",
+      [
+        146,
+        57,
+        117,
+        81
+      ],
+      0.918859649122807
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000083.jpg",
+    "winner": [
+      "forward_right",
+      [
+        161,
+        52,
+        108,
+        78
+      ],
+      0.8881578947368421
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000084.jpg",
+    "winner": [
+      "forward_right",
+      [
+        154,
+        61,
+        93,
+        67
+      ],
+      0.8881578947368421
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000085.jpg",
+    "winner": [
+      "forward_right",
+      [
+        139,
+        113,
+        79,
+        53
+      ],
+      0.9298245614035088
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000086.jpg",
+    "winner": [
+      "forward_right",
+      [
+        136,
+        117,
+        72,
+        58
+      ],
+      0.9385964912280702
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000087.jpg",
+    "winner": [
+      "forward_right",
+      [
+        142,
+        111,
+        69,
+        55
+      ],
+      0.9429824561403509
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000088.jpg",
+    "winner": [
+      "forward_right",
+      [
+        155,
+        104,
+        69,
+        54
+      ],
+      0.9451754385964912
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000089.jpg",
+    "winner": [
+      "forward_right",
+      [
+        164,
+        91,
+        71,
+        54
+      ],
+      0.9320175438596491
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000090.jpg",
+    "winner": [
+      "forward_right",
+      [
+        160,
+        95,
+        71,
+        53
+      ],
+      0.9517543859649122
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000091.jpg",
+    "winner": [
+      "forward_right",
+      [
+        146,
+        92,
+        70,
+        53
+      ],
+      0.9276315789473685
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000092.jpg",
+    "winner": [
+      "forward_right",
+      [
+        144,
+        88,
+        68,
+        48
+      ],
+      0.9451754385964912
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000093.jpg",
+    "winner": [
+      "forward_right",
+      [
+        148,
+        90,
+        64,
+        43
+      ],
+      0.9364035087719298
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000094.jpg",
+    "winner": [
+      "forward_right",
+      [
+        152,
+        88,
+        60,
+        41
+      ],
+      0.9254385964912281
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000095.jpg",
+    "winner": [
+      "forward_right",
+      [
+        164,
+        94,
+        58,
+        37
+      ],
+      0.9364035087719298
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000096.jpg",
+    "winner": [
+      "forward_right",
+      [
+        169,
+        96,
+        55,
+        36
+      ],
+      0.9254385964912281
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000097.jpg",
+    "winner": [
+      "forward_right",
+      [
+        190,
+        90,
+        52,
+        33
+      ],
+      0.9122807017543859
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000098.jpg",
+    "winner": [
+      "forward_right",
+      [
+        208,
+        91,
+        57,
+        35
+      ],
+      0.8530701754385965
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000099.jpg",
+    "winner": [
+      "forward_right",
+      [
+        176,
+        93,
+        52,
+        33
+      ],
+      0.9100877192982456
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000100.jpg",
+    "winner": [
+      "forward_right",
+      [
+        137,
+        88,
+        60,
+        38
+      ],
+      0.9254385964912281
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000101.jpg",
+    "winner": [
+      "forward_right",
+      [
+        95,
+        98,
+        56,
+        34
+      ],
+      0.8706140350877193
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000102.jpg",
+    "winner": [
+      "forward_right",
+      [
+        53,
+        100,
+        56,
+        35
+      ],
+      0.8925438596491229
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000103.jpg",
+    "winner": [
+      "forward_right",
+      [
+        26,
+        99,
+        60,
+        38
+      ],
+      0.8859649122807017
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000104.jpg",
+    "winner": [
+      "forward_right",
+      [
+        63,
+        92,
+        57,
+        35
+      ],
+      0.8574561403508771
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000105.jpg",
+    "winner": [
+      "forward_right",
+      [
+        107,
+        98,
+        54,
+        36
+      ],
+      0.8925438596491229
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000106.jpg",
+    "winner": [
+      "forward_right",
+      [
+        115,
+        91,
+        58,
+        41
+      ],
+      0.8574561403508771
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000107.jpg",
+    "winner": [
+      "forward_right",
+      [
+        169,
+        78,
+        62,
+        54
+      ],
+      0.8201754385964912
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000108.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000109.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000110.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000114.jpg",
+    "winner": [
+      "forward_right",
+      [
+        15,
+        100,
+        68,
+        49
+      ],
+      0.8596491228070176
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000116.jpg",
+    "winner": [
+      "forward_right",
+      [
+        8,
+        99,
+        70,
+        53
+      ],
+      0.8947368421052632
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000117.jpg",
+    "winner": [
+      "forward_right",
+      [
+        48,
+        93,
+        65,
+        54
+      ],
+      0.8793859649122807
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000118.jpg",
+    "winner": [
+      "forward_right",
+      [
+        71,
+        95,
+        67,
+        48
+      ],
+      0.9342105263157895
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000119.jpg",
+    "winner": [
+      "forward_right",
+      [
+        87,
+        90,
+        72,
+        51
+      ],
+      0.9210526315789473
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000120.jpg",
+    "winner": [
+      "forward_right",
+      [
+        110,
+        84,
+        76,
+        59
+      ],
+      0.9100877192982456
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000121.jpg",
+    "winner": [
+      "forward_right",
+      [
+        135,
+        83,
+        80,
+        64
+      ],
+      0.8837719298245614
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000122.jpg",
+    "winner": [
+      "forward_right",
+      [
+        157,
+        88,
+        77,
+        68
+      ],
+      0.8201754385964912
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000123.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000160.jpg",
+    "winner": [
+      "forward_right",
+      [
+        157,
+        72,
+        68,
+        48
+      ],
+      0.918859649122807
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000161.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000162.jpg",
+    "winner": [
+      "forward_right",
+      [
+        53,
+        58,
+        72,
+        56
+      ],
+      0.8289473684210527
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000165.jpg",
+    "winner": [
+      "forward_right",
+      [
+        6,
+        109,
+        65,
+        51
+      ],
+      0.8574561403508771
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000166.jpg",
+    "winner": [
+      "forward_right",
+      [
+        116,
+        137,
+        61,
+        49
+      ],
+      0.8903508771929824
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000167.jpg",
+    "winner": [
+      "forward_right",
+      [
+        165,
+        143,
+        60,
+        49
+      ],
+      0.9144736842105263
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000168.jpg",
+    "winner": [
+      "forward_right",
+      [
+        176,
+        163,
+        60,
+        49
+      ],
+      0.8793859649122807
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000169.jpg",
+    "winner": [
+      "forward_right",
+      [
+        167,
+        164,
+        65,
+        53
+      ],
+      0.8552631578947368
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000170.jpg",
+    "winner": [
+      "forward_right",
+      [
+        164,
+        156,
+        60,
+        49
+      ],
+      0.8991228070175439
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000011_frame_000171.jpg",
+    "winner": [
+      "forward_right",
+      [
+        159,
+        149,
+        58,
+        47
+      ],
+      0.8969298245614035
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000012_frame_000001.jpg",
+    "winner": [
+      "forward_left",
+      [
+        142,
+        98,
+        64,
+        48
+      ],
+      0.9320175438596491
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000012_frame_000002.jpg",
+    "winner": [
+      "forward_left",
+      [
+        136,
+        91,
+        65,
+        51
+      ],
+      0.9078947368421053
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000012_frame_000003.jpg",
+    "winner": [
+      "forward_left",
+      [
+        135,
+        82,
+        62,
+        46
+      ],
+      0.918859649122807
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000012_frame_000004.jpg",
+    "winner": [
+      "forward_left",
+      [
+        135,
+        73,
+        64,
+        50
+      ],
+      0.8947368421052632
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000012_frame_000005.jpg",
+    "winner": [
+      "forward_left",
+      [
+        139,
+        83,
+        60,
+        46
+      ],
+      0.9298245614035088
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000012_frame_000006.jpg",
+    "winner": [
+      "forward_left",
+      [
+        125,
+        109,
+        61,
+        45
+      ],
+      0.9605263157894737
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000012_frame_000007.jpg",
+    "winner": [
+      "forward_left",
+      [
+        115,
+        82,
+        65,
+        48
+      ],
+      0.956140350877193
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000012_frame_000008.jpg",
+    "winner": [
+      "forward_left",
+      [
+        104,
+        50,
+        62,
+        43
+      ],
+      0.9166666666666666
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000012_frame_000009.jpg",
+    "winner": [
+      "forward_left",
+      [
+        96,
+        19,
+        64,
+        48
+      ],
+      0.9802631578947368
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000012_frame_000010.jpg",
+    "winner": [
+      "forward_left",
+      [
+        98,
+        13,
+        64,
+        49
+      ],
+      0.9232456140350878
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000002.jpg",
+    "winner": [
+      "stop",
+      [
+        141,
+        59,
+        91,
+        57
+      ],
+      0.918859649122807
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000003.jpg",
+    "winner": [
+      "stop",
+      [
+        139,
+        55,
+        89,
+        57
+      ],
+      0.9232456140350878
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000017.jpg",
+    "winner": [
+      "stop",
+      [
+        158,
+        56,
+        81,
+        37
+      ],
+      0.8421052631578947
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000022.jpg",
+    "winner": [
+      "stop",
+      [
+        114,
+        55,
+        93,
+        53
+      ],
+      0.8662280701754386
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000023.jpg",
+    "winner": [
+      "stop",
+      [
+        113,
+        54,
+        91,
+        55
+      ],
+      0.9013157894736842
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000024.jpg",
+    "winner": [
+      "stop",
+      [
+        110,
+        24,
+        95,
+        61
+      ],
+      0.8114035087719298
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000025.jpg",
+    "winner": [
+      "stop",
+      [
+        110,
+        25,
+        94,
+        64
+      ],
+      0.8552631578947368
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000026.jpg",
+    "winner": [
+      "stop",
+      [
+        104,
+        41,
+        93,
+        61
+      ],
+      0.8903508771929824
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000027.jpg",
+    "winner": [
+      "stop",
+      [
+        116,
+        55,
+        92,
+        63
+      ],
+      0.9100877192982456
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000028.jpg",
+    "winner": [
+      "stop",
+      [
+        121,
+        57,
+        94,
+        65
+      ],
+      0.8881578947368421
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000029.jpg",
+    "winner": [
+      "stop",
+      [
+        131,
+        69,
+        97,
+        70
+      ],
+      0.918859649122807
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000030.jpg",
+    "winner": [
+      "stop",
+      [
+        136,
+        84,
+        97,
+        73
+      ],
+      0.8508771929824561
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000031.jpg",
+    "winner": [
+      "stop",
+      [
+        141,
+        82,
+        99,
+        74
+      ],
+      0.8355263157894737
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000032.jpg",
+    "winner": [
+      "stop",
+      [
+        144,
+        75,
+        100,
+        72
+      ],
+      0.8552631578947368
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000033.jpg",
+    "winner": [
+      "stop",
+      [
+        151,
+        79,
+        99,
+        73
+      ],
+      0.831140350877193
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000034.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000035.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000036.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000038.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000039.jpg",
+    "winner": [
+      "stop",
+      [
+        174,
+        101,
+        93,
+        68
+      ],
+      0.8662280701754386
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000040.jpg",
+    "winner": [
+      "stop",
+      [
+        178,
+        97,
+        93,
+        69
+      ],
+      0.8596491228070176
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000041.jpg",
+    "winner": [
+      "stop",
+      [
+        179,
+        96,
+        92,
+        66
+      ],
+      0.8771929824561403
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000042.jpg",
+    "winner": [
+      "stop",
+      [
+        176,
+        95,
+        90,
+        65
+      ],
+      0.8728070175438597
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000044.jpg",
+    "winner": [
+      "stop",
+      [
+        124,
+        106,
+        96,
+        75
+      ],
+      0.881578947368421
+    ],
+    "wrong": true
+  },
+  {
+    "image": "session_000014_frame_000045.jpg",
+    "winner": [
+      "stop",
+      [
+        91,
+        103,
+        103,
+        84
+      ],
+      0.8793859649122807
+    ],
+    "wrong": true
+  },
+  {
+    "image": "session_000014_frame_000046.jpg",
+    "winner": [
+      "stop",
+      [
+        62,
+        100,
+        114,
+        88
+      ],
+      0.7807017543859649
+    ],
+    "wrong": true
+  },
+  {
+    "image": "session_000014_frame_000047.jpg",
+    "winner": [
+      "stop",
+      [
+        50,
+        93,
+        119,
+        98
+      ],
+      0.8114035087719298
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000048.jpg",
+    "winner": [
+      "stop",
+      [
+        43,
+        123,
+        117,
+        102
+      ],
+      0.8333333333333334
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000052.jpg",
+    "winner": [
+      "stop",
+      [
+        109,
+        166,
+        78,
+        68
+      ],
+      0.7741228070175439
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000053.jpg",
+    "winner": [
+      "stop",
+      [
+        124,
+        139,
+        76,
+        66
+      ],
+      0.8421052631578947
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000054.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000055.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000056.jpg",
+    "winner": [
+      "stop",
+      [
+        135,
+        126,
+        85,
+        72
+      ],
+      0.8026315789473685
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000057.jpg",
+    "winner": [
+      "stop",
+      [
+        119,
+        117,
+        90,
+        76
+      ],
+      0.8333333333333334
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000058.jpg",
+    "winner": [
+      "stop",
+      [
+        125,
+        124,
+        92,
+        75
+      ],
+      0.8771929824561403
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000059.jpg",
+    "winner": [
+      "stop",
+      [
+        123,
+        151,
+        93,
+        76
+      ],
+      0.8157894736842105
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000060.jpg",
+    "winner": [
+      "stop",
+      [
+        129,
+        175,
+        97,
+        65
+      ],
+      0.8004385964912281
+    ],
+    "wrong": true
+  },
+  {
+    "image": "session_000014_frame_000061.jpg",
+    "winner": [
+      "stop",
+      [
+        151,
+        155,
+        96,
+        69
+      ],
+      0.8574561403508771
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000062.jpg",
+    "winner": [
+      "stop",
+      [
+        146,
+        119,
+        96,
+        64
+      ],
+      0.8157894736842105
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000063.jpg",
+    "winner": [
+      "stop",
+      [
+        154,
+        115,
+        96,
+        60
+      ],
+      0.8048245614035088
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000064.jpg",
+    "winner": [
+      "stop",
+      [
+        136,
+        110,
+        95,
+        56
+      ],
+      0.8333333333333334
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000065.jpg",
+    "winner": [
+      "stop",
+      [
+        154,
+        118,
+        97,
+        57
+      ],
+      0.8048245614035088
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000066.jpg",
+    "winner": [
+      "stop",
+      [
+        133,
+        106,
+        96,
+        56
+      ],
+      0.8157894736842105
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000067.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000068.jpg",
+    "winner": [
+      "stop",
+      [
+        102,
+        114,
+        97,
+        58
+      ],
+      0.8289473684210527
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000069.jpg",
+    "winner": [
+      "stop",
+      [
+        133,
+        118,
+        94,
+        56
+      ],
+      0.9122807017543859
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000070.jpg",
+    "winner": [
+      "stop",
+      [
+        150,
+        141,
+        92,
+        58
+      ],
+      0.8464912280701754
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000071.jpg",
+    "winner": [
+      "stop",
+      [
+        138,
+        139,
+        92,
+        56
+      ],
+      0.918859649122807
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000072.jpg",
+    "winner": [
+      "stop",
+      [
+        112,
+        120,
+        92,
+        56
+      ],
+      0.9144736842105263
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000073.jpg",
+    "winner": [
+      "stop",
+      [
+        84,
+        130,
+        93,
+        54
+      ],
+      0.8618421052631579
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000074.jpg",
+    "winner": [
+      "stop",
+      [
+        79,
+        117,
+        92,
+        52
+      ],
+      0.8486842105263158
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000075.jpg",
+    "winner": [
+      "stop",
+      [
+        54,
+        103,
+        93,
+        49
+      ],
+      0.8399122807017544
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000076.jpg",
+    "winner": [
+      "stop",
+      [
+        47,
+        98,
+        94,
+        48
+      ],
+      0.8333333333333334
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000077.jpg",
+    "winner": [
+      "stop",
+      [
+        83,
+        95,
+        92,
+        48
+      ],
+      0.8223684210526315
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000078.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000079.jpg",
+    "winner": [
+      "stop",
+      [
+        98,
+        100,
+        97,
+        51
+      ],
+      0.7960526315789473
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000080.jpg",
+    "winner": [
+      "stop",
+      [
+        96,
+        113,
+        97,
+        52
+      ],
+      0.8728070175438597
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000081.jpg",
+    "winner": [
+      "stop",
+      [
+        79,
+        115,
+        100,
+        54
+      ],
+      0.8201754385964912
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000082.jpg",
+    "winner": [
+      "stop",
+      [
+        89,
+        96,
+        97,
+        53
+      ],
+      0.831140350877193
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000083.jpg",
+    "winner": [
+      "stop",
+      [
+        120,
+        100,
+        98,
+        52
+      ],
+      0.8179824561403509
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000084.jpg",
+    "winner": [
+      "stop",
+      [
+        150,
+        92,
+        97,
+        50
+      ],
+      0.8135964912280702
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000085.jpg",
+    "winner": [
+      "stop",
+      [
+        160,
+        82,
+        95,
+        49
+      ],
+      0.8048245614035088
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000086.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000087.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000088.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000089.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000090.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000091.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000092.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000093.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000094.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000095.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000096.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000097.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000098.jpg",
+    "winner": [
+      "stop",
+      [
+        114,
+        103,
+        92,
+        66
+      ],
+      0.8333333333333334
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000099.jpg",
+    "winner": [
+      "stop",
+      [
+        90,
+        76,
+        103,
+        90
+      ],
+      0.9320175438596491
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000100.jpg",
+    "winner": [
+      "stop",
+      [
+        95,
+        83,
+        105,
+        87
+      ],
+      0.9078947368421053
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000101.jpg",
+    "winner": [
+      "stop",
+      [
+        120,
+        90,
+        103,
+        80
+      ],
+      0.8903508771929824
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000102.jpg",
+    "winner": [
+      "stop",
+      [
+        141,
+        97,
+        102,
+        77
+      ],
+      0.8245614035087719
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000103.jpg",
+    "winner": [
+      "stop",
+      [
+        153,
+        125,
+        103,
+        57
+      ],
+      0.8004385964912281
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000104.jpg",
+    "winner": [
+      "stop",
+      [
+        125,
+        106,
+        101,
+        68
+      ],
+      0.7960526315789473
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000105.jpg",
+    "winner": [
+      "stop",
+      [
+        101,
+        97,
+        111,
+        77
+      ],
+      0.8223684210526315
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000107.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000108.jpg",
+    "winner": [
+      "stop",
+      [
+        108,
+        111,
+        98,
+        72
+      ],
+      0.8925438596491229
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000156.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000158.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000160.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000161.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000162.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000014_frame_000163.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000001.jpg",
+    "winner": [
+      "yield",
+      [
+        126,
+        87,
+        107,
+        69
+      ],
+      1.0
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000003.jpg",
+    "winner": [
+      "yield",
+      [
+        140,
+        74,
+        108,
+        68
+      ],
+      0.9320175438596491
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000004.jpg",
+    "winner": [
+      "yield",
+      [
+        138,
+        87,
+        107,
+        67
+      ],
+      0.9517543859649122
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000006.jpg",
+    "winner": [
+      "yield",
+      [
+        124,
+        100,
+        105,
+        61
+      ],
+      0.9714912280701754
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000009.jpg",
+    "winner": [
+      "yield",
+      [
+        116,
+        57,
+        103,
+        49
+      ],
+      0.9342105263157895
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000010.jpg",
+    "winner": [
+      "yield",
+      [
+        107,
+        60,
+        101,
+        48
+      ],
+      0.9320175438596491
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000011.jpg",
+    "winner": [
+      "yield",
+      [
+        102,
+        73,
+        101,
+        48
+      ],
+      0.9539473684210527
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000012.jpg",
+    "winner": [
+      "yield",
+      [
+        90,
+        78,
+        101,
+        50
+      ],
+      0.8574561403508771
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000013.jpg",
+    "winner": [
+      "yield",
+      [
+        80,
+        86,
+        104,
+        54
+      ],
+      0.8442982456140351
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000015.jpg",
+    "winner": [
+      "yield",
+      [
+        85,
+        98,
+        112,
+        63
+      ],
+      0.8574561403508771
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000016.jpg",
+    "winner": [
+      "yield",
+      [
+        88,
+        85,
+        116,
+        68
+      ],
+      0.8377192982456141
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000017.jpg",
+    "winner": [
+      "yield",
+      [
+        91,
+        83,
+        120,
+        73
+      ],
+      0.9057017543859649
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000021.jpg",
+    "winner": [
+      "yield",
+      [
+        149,
+        77,
+        114,
+        82
+      ],
+      0.786
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000026.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000028.jpg",
+    "winner": [
+      "yield",
+      [
+        106,
+        74,
+        121,
+        94
+      ],
+      0.773
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000029.jpg",
+    "winner": [
+      "yield",
+      [
+        99,
+        75,
+        122,
+        92
+      ],
+      0.89
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000036.jpg",
+    "winner": [
+      "yield",
+      [
+        104,
+        69,
+        116,
+        93
+      ],
+      0.9517543859649122
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000037.jpg",
+    "winner": [
+      "yield",
+      [
+        104,
+        76,
+        111,
+        91
+      ],
+      0.8245614035087719
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000039.jpg",
+    "winner": [
+      "yield",
+      [
+        85,
+        68,
+        112,
+        94
+      ],
+      0.8530701754385965
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000040.jpg",
+    "winner": [
+      "yield",
+      [
+        74,
+        68,
+        113,
+        96
+      ],
+      0.8179824561403509
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000042.jpg",
+    "winner": [
+      "yield",
+      [
+        80,
+        93,
+        110,
+        86
+      ],
+      0.838
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000043.jpg",
+    "winner": [
+      "yield",
+      [
+        108,
+        103,
+        104,
+        77
+      ],
+      0.9210526315789473
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000044.jpg",
+    "winner": [
+      "yield",
+      [
+        118,
+        110,
+        98,
+        69
+      ],
+      0.9451754385964912
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000047.jpg",
+    "winner": [
+      "yield",
+      [
+        112,
+        90,
+        95,
+        46
+      ],
+      0.9100877192982456
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000049.jpg",
+    "winner": [
+      "yield",
+      [
+        107,
+        102,
+        96,
+        40
+      ],
+      0.8969298245614035
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000051.jpg",
+    "winner": [
+      "yield",
+      [
+        133,
+        120,
+        103,
+        47
+      ],
+      0.8377192982456141
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000054.jpg",
+    "winner": [
+      "yield",
+      [
+        119,
+        114,
+        116,
+        61
+      ],
+      0.8442982456140351
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000057.jpg",
+    "winner": [
+      "yield",
+      [
+        117,
+        150,
+        115,
+        81
+      ],
+      0.7916666666666666
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000062.jpg",
+    "winner": [
+      "yield",
+      [
+        102,
+        157,
+        76,
+        72
+      ],
+      0.8070175438596491
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000066.jpg",
+    "winner": [
+      "yield",
+      [
+        131,
+        117,
+        86,
+        74
+      ],
+      0.8267543859649122
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000067.jpg",
+    "winner": [
+      "yield",
+      [
+        100,
+        129,
+        88,
+        76
+      ],
+      0.825
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000068.jpg",
+    "winner": [
+      "yield",
+      [
+        76,
+        160,
+        97,
+        80
+      ],
+      0.825
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000073.jpg",
+    "winner": [
+      "yield",
+      [
+        132,
+        140,
+        119,
+        100
+      ],
+      0.799
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000074.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000075.jpg",
+    "winner": [
+      "yield",
+      [
+        110,
+        135,
+        122,
+        89
+      ],
+      0.8442982456140351
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000076.jpg",
+    "winner": [
+      "yield",
+      [
+        95,
+        137,
+        117,
+        85
+      ],
+      0.831140350877193
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000077.jpg",
+    "winner": [
+      "yield",
+      [
+        68,
+        139,
+        114,
+        82
+      ],
+      0.825
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000078.jpg",
+    "winner": [
+      "yield",
+      [
+        47,
+        143,
+        112,
+        80
+      ],
+      0.838
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000079.jpg",
+    "winner": [
+      "yield",
+      [
+        45,
+        148,
+        107,
+        78
+      ],
+      0.877
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000080.jpg",
+    "winner": [
+      "yield",
+      [
+        49,
+        142,
+        101,
+        73
+      ],
+      0.786
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000086.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000087.jpg",
+    "winner": [
+      "yield",
+      [
+        151,
+        148,
+        90,
+        72
+      ],
+      0.8267543859649122
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000088.jpg",
+    "winner": [
+      "yield",
+      [
+        127,
+        149,
+        97,
+        74
+      ],
+      0.864
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000089.jpg",
+    "winner": [
+      "yield",
+      [
+        113,
+        152,
+        98,
+        77
+      ],
+      0.864
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000092.jpg",
+    "winner": [
+      "yield",
+      [
+        57,
+        156,
+        109,
+        84
+      ],
+      0.8596491228070176
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000094.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000095.jpg",
+    "winner": [
+      "yield",
+      [
+        128,
+        122,
+        97,
+        75
+      ],
+      0.799
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000096.jpg",
+    "winner": [
+      "yield",
+      [
+        125,
+        135,
+        92,
+        73
+      ],
+      0.812
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000097.jpg",
+    "winner": [
+      "yield",
+      [
+        111,
+        156,
+        89,
+        76
+      ],
+      0.8070175438596491
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000098.jpg",
+    "winner": [
+      "yield",
+      [
+        131,
+        165,
+        89,
+        75
+      ],
+      0.8421052631578947
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000101.jpg",
+    "winner": [
+      "yield",
+      [
+        126,
+        160,
+        90,
+        80
+      ],
+      0.8706140350877193
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000105.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000110.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000111.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000015_frame_000112.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000001.jpg",
+    "winner": [
+      "straight",
+      [
+        103,
+        114,
+        133,
+        92
+      ],
+      0.9298245614035088
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000002.jpg",
+    "winner": [
+      "straight",
+      [
+        145,
+        124,
+        105,
+        72
+      ],
+      0.9583333333333334
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000003.jpg",
+    "winner": [
+      "straight",
+      [
+        151,
+        112,
+        101,
+        68
+      ],
+      0.9254385964912281
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000004.jpg",
+    "winner": [
+      "straight",
+      [
+        151,
+        102,
+        97,
+        66
+      ],
+      0.9144736842105263
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000005.jpg",
+    "winner": [
+      "straight",
+      [
+        140,
+        98,
+        108,
+        76
+      ],
+      0.8771929824561403
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000006.jpg",
+    "winner": [
+      "straight",
+      [
+        145,
+        113,
+        99,
+        70
+      ],
+      0.8596491228070176
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000007.jpg",
+    "winner": [
+      "straight",
+      [
+        155,
+        117,
+        94,
+        65
+      ],
+      0.8618421052631579
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000008.jpg",
+    "winner": [
+      "straight",
+      [
+        159,
+        118,
+        77,
+        52
+      ],
+      0.9013157894736842
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000009.jpg",
+    "winner": [
+      "straight",
+      [
+        150,
+        113,
+        77,
+        51
+      ],
+      0.8991228070175439
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000010.jpg",
+    "winner": [
+      "straight",
+      [
+        141,
+        103,
+        77,
+        50
+      ],
+      0.9276315789473685
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000011.jpg",
+    "winner": [
+      "straight",
+      [
+        114,
+        98,
+        80,
+        50
+      ],
+      0.956140350877193
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000012.jpg",
+    "winner": [
+      "straight",
+      [
+        98,
+        103,
+        82,
+        52
+      ],
+      0.9780701754385965
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000013.jpg",
+    "winner": [
+      "straight",
+      [
+        88,
+        105,
+        84,
+        54
+      ],
+      0.9583333333333334
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000014.jpg",
+    "winner": [
+      "straight",
+      [
+        87,
+        103,
+        87,
+        56
+      ],
+      0.9495614035087719
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000015.jpg",
+    "winner": [
+      "straight",
+      [
+        92,
+        99,
+        89,
+        57
+      ],
+      0.9429824561403509
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000016.jpg",
+    "winner": [
+      "straight",
+      [
+        110,
+        101,
+        91,
+        59
+      ],
+      0.9605263157894737
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000017.jpg",
+    "winner": [
+      "straight",
+      [
+        118,
+        105,
+        92,
+        60
+      ],
+      0.9407894736842105
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000018.jpg",
+    "winner": [
+      "straight",
+      [
+        103,
+        103,
+        92,
+        60
+      ],
+      0.8881578947368421
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000019.jpg",
+    "winner": [
+      "straight",
+      [
+        81,
+        93,
+        109,
+        70
+      ],
+      0.8333333333333334
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000020.jpg",
+    "winner": [
+      "straight",
+      [
+        70,
+        91,
+        110,
+        68
+      ],
+      0.8157894736842105
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000021.jpg",
+    "winner": [
+      "straight",
+      [
+        71,
+        95,
+        108,
+        68
+      ],
+      0.8223684210526315
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000022.jpg",
+    "winner": [
+      "straight",
+      [
+        79,
+        95,
+        108,
+        69
+      ],
+      0.8552631578947368
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000023.jpg",
+    "winner": [
+      "straight",
+      [
+        78,
+        85,
+        108,
+        69
+      ],
+      0.8947368421052632
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000024.jpg",
+    "winner": [
+      "straight",
+      [
+        101,
+        95,
+        92,
+        59
+      ],
+      0.9298245614035088
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000025.jpg",
+    "winner": [
+      "straight",
+      [
+        103,
+        91,
+        90,
+        58
+      ],
+      0.9671052631578947
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000026.jpg",
+    "winner": [
+      "straight",
+      [
+        120,
+        89,
+        92,
+        57
+      ],
+      0.9692982456140351
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000027.jpg",
+    "winner": [
+      "straight",
+      [
+        126,
+        86,
+        107,
+        65
+      ],
+      0.9473684210526315
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000028.jpg",
+    "winner": [
+      "straight",
+      [
+        144,
+        95,
+        96,
+        59
+      ],
+      0.9166666666666666
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000029.jpg",
+    "winner": [
+      "straight",
+      [
+        149,
+        96,
+        101,
+        62
+      ],
+      0.881578947368421
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000030.jpg",
+    "winner": [
+      "straight",
+      [
+        157,
+        97,
+        103,
+        63
+      ],
+      0.8793859649122807
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000031.jpg",
+    "winner": [
+      "straight",
+      [
+        151,
+        93,
+        126,
+        73
+      ],
+      0.8245614035087719
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000032.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000033.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000034.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000035.jpg",
+    "winner": [
+      "straight",
+      [
+        167,
+        106,
+        92,
+        53
+      ],
+      0.8223684210526315
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000036.jpg",
+    "winner": [
+      "straight",
+      [
+        142,
+        102,
+        85,
+        50
+      ],
+      0.8728070175438597
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000037.jpg",
+    "winner": [
+      "straight",
+      [
+        127,
+        97,
+        81,
+        49
+      ],
+      0.8991228070175439
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000038.jpg",
+    "winner": [
+      "straight",
+      [
+        118,
+        82,
+        80,
+        49
+      ],
+      0.9320175438596491
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000039.jpg",
+    "winner": [
+      "straight",
+      [
+        115,
+        69,
+        81,
+        51
+      ],
+      0.9035087719298246
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000040.jpg",
+    "winner": [
+      "straight",
+      [
+        132,
+        70,
+        80,
+        52
+      ],
+      0.9451754385964912
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000041.jpg",
+    "winner": [
+      "straight",
+      [
+        129,
+        91,
+        81,
+        57
+      ],
+      0.9429824561403509
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000042.jpg",
+    "winner": [
+      "straight",
+      [
+        124,
+        94,
+        82,
+        60
+      ],
+      0.9714912280701754
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000043.jpg",
+    "winner": [
+      "straight",
+      [
+        124,
+        96,
+        85,
+        64
+      ],
+      0.9824561403508771
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000045.jpg",
+    "winner": [
+      "straight",
+      [
+        123,
+        65,
+        92,
+        70
+      ],
+      0.9692982456140351
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000046.jpg",
+    "winner": [
+      "straight",
+      [
+        127,
+        72,
+        91,
+        68
+      ],
+      0.9802631578947368
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000047.jpg",
+    "winner": [
+      "straight",
+      [
+        127,
+        77,
+        88,
+        65
+      ],
+      0.9736842105263158
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000048.jpg",
+    "winner": [
+      "straight",
+      [
+        125,
+        81,
+        89,
+        66
+      ],
+      0.9627192982456141
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000049.jpg",
+    "winner": [
+      "straight",
+      [
+        124,
+        79,
+        89,
+        65
+      ],
+      0.9714912280701754
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000050.jpg",
+    "winner": [
+      "straight",
+      [
+        107,
+        70,
+        92,
+        64
+      ],
+      0.9342105263157895
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000051.jpg",
+    "winner": [
+      "straight",
+      [
+        105,
+        45,
+        91,
+        56
+      ],
+      0.9210526315789473
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000053.jpg",
+    "winner": [
+      "straight",
+      [
+        105,
+        85,
+        93,
+        68
+      ],
+      0.8377192982456141
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000058.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000059.jpg",
+    "winner": [
+      "straight",
+      [
+        168,
+        150,
+        64,
+        58
+      ],
+      0.9364035087719298
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000061.jpg",
+    "winner": [
+      "straight",
+      [
+        142,
+        161,
+        76,
+        66
+      ],
+      0.9583333333333334
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000062.jpg",
+    "winner": [
+      "straight",
+      [
+        129,
+        146,
+        79,
+        68
+      ],
+      0.9736842105263158
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000063.jpg",
+    "winner": [
+      "straight",
+      [
+        140,
+        151,
+        83,
+        68
+      ],
+      0.9692982456140351
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000064.jpg",
+    "winner": [
+      "straight",
+      [
+        133,
+        160,
+        89,
+        72
+      ],
+      0.9605263157894737
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000065.jpg",
+    "winner": [
+      "straight",
+      [
+        136,
+        143,
+        93,
+        68
+      ],
+      0.9627192982456141
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000066.jpg",
+    "winner": [
+      "straight",
+      [
+        132,
+        123,
+        97,
+        67
+      ],
+      0.9605263157894737
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000067.jpg",
+    "winner": [
+      "straight",
+      [
+        144,
+        94,
+        100,
+        60
+      ],
+      0.9473684210526315
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000068.jpg",
+    "winner": [
+      "straight",
+      [
+        136,
+        78,
+        100,
+        56
+      ],
+      0.9780701754385965
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000069.jpg",
+    "winner": [
+      "straight",
+      [
+        130,
+        88,
+        100,
+        54
+      ],
+      0.9758771929824561
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000070.jpg",
+    "winner": [
+      "straight",
+      [
+        120,
+        94,
+        96,
+        52
+      ],
+      0.9583333333333334
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000071.jpg",
+    "winner": [
+      "straight",
+      [
+        107,
+        103,
+        93,
+        51
+      ],
+      0.9539473684210527
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000072.jpg",
+    "winner": [
+      "straight",
+      [
+        93,
+        110,
+        92,
+        49
+      ],
+      0.9100877192982456
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000073.jpg",
+    "winner": [
+      "straight",
+      [
+        88,
+        101,
+        106,
+        56
+      ],
+      0.8903508771929824
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000074.jpg",
+    "winner": [
+      "straight",
+      [
+        115,
+        101,
+        88,
+        46
+      ],
+      0.9451754385964912
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000075.jpg",
+    "winner": [
+      "straight",
+      [
+        121,
+        86,
+        87,
+        45
+      ],
+      0.9605263157894737
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000076.jpg",
+    "winner": [
+      "straight",
+      [
+        132,
+        84,
+        89,
+        48
+      ],
+      0.9320175438596491
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000077.jpg",
+    "winner": [
+      "straight",
+      [
+        131,
+        87,
+        93,
+        53
+      ],
+      0.9057017543859649
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000078.jpg",
+    "winner": [
+      "straight",
+      [
+        120,
+        83,
+        97,
+        57
+      ],
+      0.8442982456140351
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000079.jpg",
+    "winner": [
+      "straight",
+      [
+        112,
+        70,
+        119,
+        70
+      ],
+      0.8114035087719298
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000080.jpg",
+    "winner": [
+      "straight",
+      [
+        129,
+        76,
+        103,
+        63
+      ],
+      0.8004385964912281
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000081.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000082.jpg",
+    "winner": [
+      "straight",
+      [
+        160,
+        66,
+        124,
+        76
+      ],
+      0.7982456140350878
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000083.jpg",
+    "winner": [
+      "straight",
+      [
+        168,
+        89,
+        98,
+        61
+      ],
+      0.8508771929824561
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000084.jpg",
+    "winner": [
+      "straight",
+      [
+        147,
+        96,
+        93,
+        56
+      ],
+      0.9407894736842105
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000085.jpg",
+    "winner": [
+      "straight",
+      [
+        114,
+        117,
+        85,
+        52
+      ],
+      0.9539473684210527
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000086.jpg",
+    "winner": [
+      "straight",
+      [
+        81,
+        110,
+        79,
+        44
+      ],
+      0.9232456140350878
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000087.jpg",
+    "winner": [
+      "straight",
+      [
+        73,
+        101,
+        74,
+        40
+      ],
+      0.9057017543859649
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000088.jpg",
+    "winner": [
+      "straight",
+      [
+        81,
+        102,
+        69,
+        38
+      ],
+      0.868421052631579
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000089.jpg",
+    "winner": [
+      "straight",
+      [
+        98,
+        95,
+        65,
+        37
+      ],
+      0.8881578947368421
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000090.jpg",
+    "winner": [
+      "straight",
+      [
+        115,
+        105,
+        76,
+        47
+      ],
+      0.8399122807017544
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000091.jpg",
+    "winner": [
+      "straight",
+      [
+        117,
+        91,
+        64,
+        41
+      ],
+      0.8640350877192983
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000092.jpg",
+    "winner": [
+      "straight",
+      [
+        105,
+        88,
+        67,
+        44
+      ],
+      0.8947368421052632
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000093.jpg",
+    "winner": [
+      "straight",
+      [
+        103,
+        85,
+        68,
+        48
+      ],
+      0.9013157894736842
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000094.jpg",
+    "winner": [
+      "straight",
+      [
+        95,
+        82,
+        73,
+        53
+      ],
+      0.9057017543859649
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000095.jpg",
+    "winner": [
+      "straight",
+      [
+        101,
+        110,
+        75,
+        56
+      ],
+      0.9122807017543859
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000096.jpg",
+    "winner": [
+      "straight",
+      [
+        98,
+        122,
+        90,
+        71
+      ],
+      0.881578947368421
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000097.jpg",
+    "winner": [
+      "straight",
+      [
+        117,
+        157,
+        81,
+        56
+      ],
+      0.9298245614035088
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000098.jpg",
+    "winner": [
+      "straight",
+      [
+        117,
+        111,
+        81,
+        48
+      ],
+      0.9298245614035088
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000099.jpg",
+    "winner": [
+      "straight",
+      [
+        112,
+        99,
+        79,
+        43
+      ],
+      0.918859649122807
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000100.jpg",
+    "winner": [
+      "straight",
+      [
+        108,
+        103,
+        76,
+        41
+      ],
+      0.8837719298245614
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000101.jpg",
+    "winner": [
+      "straight",
+      [
+        122,
+        119,
+        76,
+        39
+      ],
+      0.9166666666666666
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000103.jpg",
+    "winner": [
+      "straight",
+      [
+        107,
+        98,
+        74,
+        41
+      ],
+      0.8925438596491229
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000104.jpg",
+    "winner": [
+      "straight",
+      [
+        101,
+        130,
+        73,
+        45
+      ],
+      0.8706140350877193
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000105.jpg",
+    "winner": [
+      "straight",
+      [
+        87,
+        146,
+        73,
+        46
+      ],
+      0.8859649122807017
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000106.jpg",
+    "winner": [
+      "straight",
+      [
+        76,
+        137,
+        74,
+        49
+      ],
+      0.8771929824561403
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000107.jpg",
+    "winner": [
+      "straight",
+      [
+        54,
+        143,
+        76,
+        49
+      ],
+      0.868421052631579
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000108.jpg",
+    "winner": [
+      "straight",
+      [
+        34,
+        164,
+        96,
+        69
+      ],
+      0.8026315789473685
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000109.jpg",
+    "winner": [
+      "straight",
+      [
+        11,
+        170,
+        88,
+        61
+      ],
+      0.831140350877193
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000111.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000112.jpg",
+    "winner": [
+      "straight",
+      [
+        53,
+        127,
+        100,
+        73
+      ],
+      0.8530701754385965
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000113.jpg",
+    "winner": [
+      "straight",
+      [
+        89,
+        91,
+        118,
+        87
+      ],
+      0.8881578947368421
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000114.jpg",
+    "winner": [
+      "straight",
+      [
+        128,
+        106,
+        100,
+        71
+      ],
+      0.9298245614035088
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000115.jpg",
+    "winner": [
+      "straight",
+      [
+        148,
+        129,
+        92,
+        71
+      ],
+      0.8793859649122807
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000116.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000117.jpg",
+    "winner": null,
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000163.jpg",
+    "winner": [
+      "straight",
+      [
+        74,
+        111,
+        112,
+        74
+      ],
+      0.8355263157894737
+    ],
+    "wrong": false
+  },
+  {
+    "image": "session_000017_frame_000164.jpg",
+    "winner": [
+      "straight",
+      [
+        62,
+        103,
+        110,
+        68
+      ],
+      0.8026315789473685
+    ],
+    "wrong": false
+  }
+]

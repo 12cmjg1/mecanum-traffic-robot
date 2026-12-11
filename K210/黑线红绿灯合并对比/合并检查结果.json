@@ -1,0 +1,32 @@
+{
+  "original_black_functions_identical": [
+    "stable_lines",
+    "verified_black_line",
+    "line_luma",
+    "scan_dark_runs",
+    "fit_road_points",
+    "RoadLine",
+    "side_line",
+    "screen_lines",
+    "black_candidates",
+    "merge_display_lines",
+    "fit_parallel_boundaries",
+    "trace_line_outline",
+    "edge_flags"
+  ],
+  "received_black_functions_identical": true,
+  "original_color_functions_preserved": true,
+  "received_color_functions_preserved": true,
+  "default_color_source": "green_fallback",
+  "blank_scene": "passed",
+  "five_signs_and_packet_ids": 5,
+  "three_frame_display": "passed",
+  "no_send_before_confirmation": "passed",
+  "no_stale_send": "passed",
+  "gap_reconfirmation": "passed",
+  "mode_switch_reconfirmation": "passed",
+  "fresh_color_exclusion": "passed",
+  "uart_packet": "15 bytes and XOR passed",
+  "source_sha256": "53060ab8407d1b163b86d54177455062214e24e59959b7658260abccaaa1c7ec",
+  "note": "Desktop shared-source and integration replay. K210 execution, frame rate and real black-line accuracy not physically tested."
+}

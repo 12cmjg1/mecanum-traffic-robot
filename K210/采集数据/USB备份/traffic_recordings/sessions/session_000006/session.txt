@@ -1,0 +1,3 @@
+class_id=1
+class_name=green_light
+box_prelabel=0

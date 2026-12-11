@@ -1,0 +1,27 @@
+{
+  "note": "CPU approximation of full candidate+classifier path; recorded images, not live board performance",
+  "targets": {
+    "1": 129,
+    "3": 92,
+    "0": 10,
+    "2": 55,
+    "4": 110
+  },
+  "located_iou50": {
+    "1": 104,
+    "3": 32,
+    "0": 4,
+    "2": 10,
+    "4": 59
+  },
+  "correct_and_accepted": {
+    "1": 89,
+    "3": 5,
+    "0": 3,
+    "2": 0,
+    "4": 45
+  },
+  "total_targets": 396,
+  "total_located": 209,
+  "total_correct_accepted": 142
+}
