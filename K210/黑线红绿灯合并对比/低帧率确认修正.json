@@ -1,0 +1,17 @@
+{
+  "frame_intervals_in_10ms_ticks": {
+    "50": {
+      "old_trigger_seconds": null,
+      "new_confirmed_trigger_seconds": 0.0
+    },
+    "67": {
+      "old_trigger_seconds": null,
+      "new_confirmed_trigger_seconds": 0.0
+    },
+    "80": {
+      "old_trigger_seconds": null,
+      "new_confirmed_trigger_seconds": 0.0
+    }
+  },
+  "note": "Timing-model reproduction plus source checks, not firmware execution. K210 confirms for >=1sec and >=3 frames; format41 skips redundant C50C confirmation. Chassis pause0.5sec, forward0.10m, pure yaw turn90deg preserved."
+}

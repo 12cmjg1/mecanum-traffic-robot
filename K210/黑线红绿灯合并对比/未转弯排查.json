@@ -1,0 +1,15 @@
+{
+  "findings": [
+    "pause dispatch still maps IDs5/6 to left/right advance",
+    "advance uses averaged four-wheel encoder distance",
+    "turn waits for10cm then commands yaw+/-90",
+    "test-mode timeout formerly returned to straight following",
+    "last-stop display hid current movement phase for2sec"
+  ],
+  "changes": [
+    "timeout always enters error stop",
+    "OLED now shows advance cm or turn degrees while last stop remains on bottom row"
+  ],
+  "unresolved": "Actual board phase, encoder progress and received sign ID are not observed. This is diagnostic preparation and timeout handling, not a verified root-cause repair.",
+  "verification": "Source branch checks only. No compilation or hardware execution."
+}

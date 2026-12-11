@@ -1,0 +1,15 @@
+{
+  "five_sign_source": "D:\\Documents\\个人资料\\方案设计与作业提交\\自动化实训\\最终设计\\K210\\五标志MLP改进版_20261207\\sign_mlp_v2_test.py",
+  "same_functions": [
+    "iou",
+    "luminance",
+    "extract_features",
+    "candidates",
+    "predict_features",
+    "accept",
+    "select_detection"
+  ],
+  "weights_sha256": "0f67565f48a994d58b90834cfe8fd4916c0e8cb763c5b6ca9972a85810b180fc",
+  "received_mono_templates": false,
+  "note": "Five-sign MLP matches the proven standalone revision exactly; road and current color logic unchanged."
+}

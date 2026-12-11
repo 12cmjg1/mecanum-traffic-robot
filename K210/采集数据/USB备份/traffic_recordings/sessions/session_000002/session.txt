@@ -1,0 +1,3 @@
+class_id=0
+class_name=red_light
+box_prelabel=0

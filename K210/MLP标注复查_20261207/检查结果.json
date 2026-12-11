@@ -1,0 +1,8 @@
+{
+  "inspected_yield_labels": 180,
+  "status": {
+    "no_automatic_change": 146,
+    "suspect_wrong_box": 34
+  },
+  "note": "Triangle consensus only proposes repairs; original labels untouched. Red=old label, cyan=proposed sign region. No model retrained or deployed."
+}

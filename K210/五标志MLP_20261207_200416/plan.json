@@ -1,0 +1,23 @@
+{
+  "seed": 43,
+  "features": "12x12 luminance samples, mean/std normalized; bbox alignment",
+  "classes": [
+    "forward_left",
+    "forward_right",
+    "yield",
+    "stop",
+    "straight",
+    "background"
+  ],
+  "hidden": 24,
+  "max_iter": 250,
+  "test_sessions": [
+    11,
+    12,
+    14,
+    15,
+    17
+  ],
+  "augmentation": "training only: crop jitter and rotation; no mirroring",
+  "data": "D:\\Documents\\\u4e2a\u4eba\u8d44\u6599\\\u65b9\u6848\u8bbe\u8ba1\u4e0e\u4f5c\u4e1a\u63d0\u4ea4\\\u81ea\u52a8\u5316\u5b9e\u8bad\\\u6700\u7ec8\u8bbe\u8ba1\\K210\\\u4e94\u7c7b\u5168\u91cf\u6807\u6ce8_20261207"
+}

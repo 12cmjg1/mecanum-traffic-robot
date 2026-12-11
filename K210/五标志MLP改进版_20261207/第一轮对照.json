@@ -1,0 +1,81 @@
+{
+  "baseline": {
+    "targets": {
+      "1": 129,
+      "3": 92,
+      "0": 10,
+      "2": 55,
+      "4": 110
+    },
+    "located": {
+      "1": 104,
+      "3": 32,
+      "0": 4,
+      "2": 2,
+      "4": 59
+    },
+    "correct": {
+      "1": 64,
+      "3": 4,
+      "0": 3,
+      "2": 0,
+      "4": 33
+    },
+    "wrong_outputs": {
+      "0": 205,
+      "2": 50,
+      "3": 1,
+      "1": 14,
+      "4": 1
+    },
+    "total_targets": 396,
+    "total_correct": 104,
+    "wrong_frames": 271,
+    "frames": 390
+  },
+  "improved": {
+    "targets": {
+      "1": 129,
+      "3": 92,
+      "0": 10,
+      "2": 55,
+      "4": 110
+    },
+    "located": {
+      "1": 115,
+      "3": 90,
+      "0": 10,
+      "2": 42,
+      "4": 108
+    },
+    "correct": {
+      "1": 105,
+      "3": 54,
+      "0": 9,
+      "2": 39,
+      "4": 106
+    },
+    "wrong_outputs": {
+      "1": 21,
+      "0": 9,
+      "3": 1,
+      "2": 1
+    },
+    "total_targets": 396,
+    "total_correct": 313,
+    "wrong_frames": 32,
+    "frames": 390
+  },
+  "repaired_images": 27,
+  "export_error": 1.235099049701205e-07,
+  "training_counts": {
+    "0": 6751,
+    "1": 4553,
+    "5": 3300,
+    "2": 3230,
+    "3": 3301,
+    "4": 222
+  },
+  "iterations": 158,
+  "evaluation": "Desktop LAB connected-component approximation, identical shared filtering/features/classifier and one-winner decision. Not a hardware test. Same repaired labels for baseline and revision. Development comparison, not untouched independent validation."
+}

@@ -25,12 +25,13 @@
 #define LINK_TIMEOUT_TICKS 100U /* 100 x 10ms = 1s */
 #define SENSOR_TIMEOUT LINK_TIMEOUT_TICKS
 #define CAMERA_TIMEOUT LINK_TIMEOUT_TICKS
-#define SIGN_FRESH_TICKS 25U
+#define SIGN_FRESH_TICKS CAMERA_TIMEOUT /* Keep the last result until the camera link expires. */
 #define OBSTACLE_MM 100U
 #define CLEAR_MM 150U
 #define MAX_ACTION_TICKS 1500U
 #define SIGN_CONFIRM_TICKS 100U
 #define SIGN_GAP_TICKS 20U
+#define SIGN_REARM_TICKS 100U /* Require 1s of visible absence after the task. */
 #define YIELD_SLOW_TICKS 50U
 #define YIELD_NORMAL_TICKS 100U
 #define BOOT_CHECK_TICKS 100U
@@ -39,6 +40,9 @@
 #define NORMAL_DRIVE_SPEED 0.15f
 #define SLOW_DRIVE_SPEED 0.08f
 #define TEST_DRIVE_SPEED 0.12f
+/* Distance after a confirmed turn sign, before starting the 90-degree turn. */
+#define TURN_APPROACH_METERS 0.10f
+#define SIGN_PAUSE_TICKS 50U /* 50 x 10ms = 0.5 seconds, excluding safety holds. */
 /* On this chassis -Vy is left; the servo's -45 degree sector faces left. */
 #define LEFT_VY (-0.10f)
 
@@ -49,7 +53,7 @@ enum {
     ST_SNAKE, ST_TURN_LEFT, ST_TURN_RIGHT,
     ST_LANE_LEFT, ST_LANE_GO, ST_PARK_BACK, ST_PARK_RIGHT,
     ST_STOP_SIGN, ST_PARKED, ST_ERROR, ST_STRAIGHT_GO, ST_YIELD,
-    ST_APPROACH, ST_BOOT
+    ST_APPROACH, ST_BOOT, ST_LEFT_ADVANCE, ST_RIGHT_ADVANCE, ST_SIGN_PAUSE
 };
 
 static uint8_t state = ST_BOOT, resume_state = ST_FOLLOW;
@@ -57,6 +61,7 @@ static uint8_t test_mode, sign_latched, sign_clear_ticks, slow_zone, red_latched
 static uint8_t light_id, sign_id, line_valid, lane_flags, center_blocked;
 static uint8_t stop_bar, visible_edges, pending_sign, sign_gap_ticks;
 static uint8_t camera_mode, camera_serial, command_token, command_mode;
+static uint8_t camera_sign_visible, camera_sign_confirmed;
 static uint8_t command_pos, command_spacing;
 static uint16_t sign_ticks, boot_ticks;
 static uint8_t sector_valid[3], sector_blocked[3], sector_clear[3];
@@ -149,6 +154,10 @@ static void ReadSensors(void)
             line_valid = (lane_flags & 3U) == 3U &&
                          (rx.k210_size & 0x01FFU) >= 60U;
             sign_id = rx.sign_id;
+            camera_sign_confirmed = (rx.k210_cx & 0x007FU) == 41U && sign_id != 0U;
+            /* Format 41 separates an unconfirmed visible card from no card. */
+            camera_sign_visible = (rx.k210_cx & 0x007FU) == 41U ?
+                ((rx.k210_size & 0x0100U) != 0U) : (sign_id != 0U);
             light_id = rx.light_id;
             if(light_id == LIGHT_RED) red_latched = 1;
             if(light_id == LIGHT_GREEN) red_latched = 0;
@@ -161,6 +170,7 @@ static void ReadSensors(void)
             stop_bar = 0;
             visible_edges = 0;
             sign_id = 0;
+            camera_sign_visible = camera_sign_confirmed = 0;
         }
 
         sector = 1U; /* Physical sensor is fixed forward. */
@@ -239,6 +249,7 @@ void Hw3_Task_Init(void)
     light_id=sign_id=line_valid=lane_flags=center_blocked=0;
     stop_bar=visible_edges=pending_sign=sign_gap_ticks=0;
     camera_mode=camera_serial=command_token=command_mode=0;
+    camera_sign_visible=camera_sign_confirmed=0;
     command_pos=command_spacing=0;
     sign_ticks=boot_ticks=0;
     serial_age=camera_age=0xFFFFU;
@@ -264,6 +275,17 @@ static void SelectMode(uint8_t testing)
 void Hw3_RequestStart(void) { SelectMode(0U); }
 void Hw3_RequestTest(void) { SelectMode(1U); }
 
+static uint8_t ActiveSignForCamera(void)
+{
+    uint8_t active = state == ST_HOLD ? resume_state : state;
+    if(active == ST_SIGN_PAUSE) return pending_sign;
+    if(active == ST_LEFT_ADVANCE || active == ST_TURN_LEFT) return SIGN_LEFT;
+    if(active == ST_RIGHT_ADVANCE || active == ST_TURN_RIGHT) return SIGN_RIGHT;
+    if(active == ST_STOP_SIGN) return SIGN_STOP;
+    if(active == ST_STRAIGHT_GO) return SIGN_STRAIGHT;
+    if(active == ST_YIELD) return SIGN_YIELD;
+    return 0U;
+}
 static void ServiceCameraCommand(void)
 {
     static uint8_t frame[5];
@@ -274,7 +296,7 @@ static void ServiceCameraCommand(void)
         frame[0]=0xA6U;
         frame[1]=command_token;
         frame[2]=command_mode;
-        frame[3]=0U;
+        frame[3]=ActiveSignForCamera();
         frame[4]=frame[0]^frame[1]^frame[2]^frame[3];
     }
     USART_SendData(USART2, frame[command_pos++]);
@@ -294,10 +316,25 @@ static void DefaultDrive(float speed)
     else Move(speed,0.0f,0.0f);
 }
 
+/* Only forward sign phases use road steering; rotation keeps its yaw target. */
+static uint8_t IsForwardSignState(uint8_t s)
+{
+    return s == ST_LEFT_ADVANCE || s == ST_RIGHT_ADVANCE ||
+           s == ST_STRAIGHT_GO || s == ST_YIELD;
+}
+static void DriveSignForward(float speed)
+{
+    float turn = Clamp(Angle(action_yaw-yaw_deg)*0.012f,-0.20f,0.20f);
+    if(visible_edges == 1U) turn = -EDGE_CORRECTION;
+    else if(visible_edges == 2U) turn = EDGE_CORRECTION;
+    Move(speed,0.0f,turn);
+}
+
 void Exp_Control_10ms(void)
 {
     float speed;
     uint8_t current_sign;
+    uint16_t required_sign_ticks;
     ReadSensors();
     ServiceCameraCommand();
     UpdateDistance();
@@ -330,18 +367,32 @@ void Exp_Control_10ms(void)
     if(state == ST_ERROR || state == ST_PARKED) { Stop(); return; }
     if(!CanContinue())
     {
+        sign_clear_ticks=0;
         if(state != ST_HOLD) { resume_state=state; state=ST_HOLD; }
         Stop();
         return;
     }
     if(state == ST_HOLD) state=resume_state;
+    /* Latch the card event, not only its class. Label flicker cannot start a new task. */
+    if(sign_latched)
+    {
+        if(state == ST_FOLLOW && !camera_sign_visible)
+        {
+            if(sign_clear_ticks < SIGN_REARM_TICKS) sign_clear_ticks++;
+            if(sign_clear_ticks >= SIGN_REARM_TICKS)
+            { sign_latched=0; sign_clear_ticks=0; }
+        }
+        else sign_clear_ticks=0;
+    }
+
 
     speed=test_mode ? TEST_DRIVE_SPEED :
                      (slow_zone || light_id == LIGHT_YELLOW ? SLOW_DRIVE_SPEED : NORMAL_DRIVE_SPEED);
     current_sign = camera_mode == command_mode && camera_age < SIGN_FRESH_TICKS ? sign_id : 0U;
+    required_sign_ticks = camera_sign_confirmed ? 1U : SIGN_CONFIRM_TICKS;
     if(state == ST_FOLLOW || state == ST_APPROACH)
     {
-        if(current_sign != 0U && current_sign != sign_latched)
+        if(current_sign != 0U && sign_latched == 0U)
         {
             sign_clear_ticks=0;
             if(current_sign != pending_sign)
@@ -351,16 +402,11 @@ void Exp_Control_10ms(void)
                 Enter(ST_APPROACH);
             }
             sign_gap_ticks=0;
-            if(sign_ticks < SIGN_CONFIRM_TICKS) sign_ticks++;
+            if(sign_ticks < required_sign_ticks) sign_ticks++;
         }
         else
         {
-            if(current_sign == 0U)
-            {
-                if(sign_clear_ticks <= SIGN_GAP_TICKS) sign_clear_ticks++;
-                if(sign_clear_ticks > SIGN_GAP_TICKS) sign_latched=0;
-            }
-            else sign_clear_ticks=0;
+            /* Only the explicit visibility-based rearm above clears the latch. */
             if(pending_sign && ++sign_gap_ticks > SIGN_GAP_TICKS)
             {
                 pending_sign=0;
@@ -368,7 +414,7 @@ void Exp_Control_10ms(void)
                 Enter(ST_FOLLOW);
             }
         }
-        if(sign_ticks < SIGN_CONFIRM_TICKS || !pending_sign)
+        if(sign_ticks < required_sign_ticks || !pending_sign)
         {
             DefaultDrive(speed);
             return;
@@ -379,6 +425,14 @@ void Exp_Control_10ms(void)
         sign_latched=pending_sign;
         sign_clear_ticks=sign_gap_ticks=0;
         sign_ticks=0;
+        /* Lock pending_sign; new detections cannot replace it during this pause. */
+        Enter(ST_SIGN_PAUSE);
+        return;
+    }
+    if(state == ST_SIGN_PAUSE)
+    {
+        Stop();
+        if(++action_ticks < SIGN_PAUSE_TICKS) return;
         switch(pending_sign)
         {
             case SIGN_CROSSWALK: Enter(ST_CROSS_LEFT); maneuver_yaw=yaw_deg; break;
@@ -386,8 +440,8 @@ void Exp_Control_10ms(void)
             case SIGN_SNAKE: Enter(ST_SNAKE); break;
             case SIGN_SPEED_SLOW: slow_zone=1; Enter(ST_FOLLOW); break;
             case SIGN_SPEED_NORMAL: slow_zone=0; Enter(ST_FOLLOW); break;
-            case SIGN_LEFT: Enter(ST_TURN_LEFT); break;
-            case SIGN_RIGHT: Enter(ST_TURN_RIGHT); break;
+            case SIGN_LEFT: Enter(ST_LEFT_ADVANCE); break;
+            case SIGN_RIGHT: Enter(ST_RIGHT_ADVANCE); break;
             case SIGN_LANE_LEFT: Enter(ST_LANE_LEFT); break;
             case SIGN_PARK: Enter(ST_PARK_BACK); break;
             case SIGN_STOP: Enter(ST_STOP_SIGN); break;
@@ -398,8 +452,10 @@ void Exp_Control_10ms(void)
         pending_sign=0;
         return;
     }
+    /* Pause the active maneuver without replacing it or advancing its timer. */
+    if(IsForwardSignState(state) && RoadStop()) { Stop(); return; }
     if(++action_ticks > MAX_ACTION_TICKS)
-    { Enter(test_mode ? ST_FOLLOW : ST_ERROR); return; }
+    { Enter(ST_ERROR); return; }
     switch(state)
     {
         case ST_CROSS_LEFT:
@@ -420,6 +476,14 @@ void Exp_Control_10ms(void)
                 Move(0.10f,((action_ticks/40U)%2U) ? 0.07f : -0.07f,0.0f);
             else Stop();
             break;
+        case ST_LEFT_ADVANCE:
+            if(action_x >= TURN_APPROACH_METERS) Enter(ST_TURN_LEFT);
+            else DriveSignForward(speed);
+            break;
+        case ST_RIGHT_ADVANCE:
+            if(action_x >= TURN_APPROACH_METERS) Enter(ST_TURN_RIGHT);
+            else DriveSignForward(speed);
+            break;
         case ST_TURN_LEFT: TurnTo(Angle(action_yaw+90.0f),ST_FOLLOW); break;
         case ST_TURN_RIGHT: TurnTo(Angle(action_yaw-90.0f),ST_FOLLOW); break;
         case ST_LANE_LEFT: Shift(0.25f,LEFT_VY,ST_LANE_GO); break;
@@ -432,11 +496,11 @@ void Exp_Control_10ms(void)
             break;
         case ST_STRAIGHT_GO:
             if(action_x >= 0.50f) Enter(ST_FOLLOW);
-            else Move(0.10f,0.0f,Clamp(Angle(action_yaw-yaw_deg)*0.012f,-0.20f,0.20f));
+            else DriveSignForward(0.10f);
             break;
         case ST_YIELD:
             if(action_ticks > YIELD_SLOW_TICKS + YIELD_NORMAL_TICKS) Enter(ST_FOLLOW);
-            else Move(action_ticks <= YIELD_SLOW_TICKS ? 0.08f : 0.15f,0.0f,0.0f);
+            else DriveSignForward(action_ticks <= YIELD_SLOW_TICKS ? 0.08f : 0.15f);
             break;
         default: Enter(ST_ERROR); break;
     }
@@ -455,9 +519,10 @@ const u8 *Hw3_GetStopReason(void)
     if(!sector_valid[1] || sector_age[1] >= 130U)
         return (const u8 *)"STOP: SONAR OLD";
     if(center_blocked) return (const u8 *)"STOP: OBSTACLE";
-    if((state == ST_FOLLOW || state == ST_APPROACH || state == ST_BOOT) && RoadStop())
+    if((state == ST_FOLLOW || state == ST_APPROACH || state == ST_BOOT || IsForwardSignState(state)) && RoadStop())
         return (const u8 *)"STOP: BLACK BAR";
     if(state == ST_BOOT) return (const u8 *)"RUN: SELF TEST";
+    if(state == ST_SIGN_PAUSE) return (const u8 *)"STOP: SIGN WAIT";
     if(state == ST_STOP_SIGN) return (const u8 *)"STOP: STOP SIGN";
     if(AbsF(robot_control.Vx)+AbsF(robot_control.Vy)+AbsF(robot_control.Vz)<0.001f)
         return (const u8 *)"STOP: TASK WAIT";
@@ -489,8 +554,8 @@ const u8 *Hw3_GetStateText(void)
 {
     static const u8 *names[]={"WAIT","LINE","HOLD",
         "XL","XR","XC","XGO","DL","DF","DS","DR","SNAK",
-        "LEFT","RGHT","LL","LGO","BACK","PR","PARK","STOP","ERR",
-        "GO","YIELD","APPR","CHK"};
+        "LEFT","RGHT","LL","LGO","BACK","PR","STOP","PARK","ERR",
+        "GO","YIELD","APPR","CHK","LADV","RADV","PAUS"};
     if(state != ST_WAIT)
     {
         if(robot_control.FlagStop || robot_check.errorflag) return (const u8 *)"SAFE";
@@ -499,10 +564,23 @@ const u8 *Hw3_GetStateText(void)
         if(red_latched) return (const u8 *)"RED";
         if(center_blocked) return (const u8 *)"OBS";
     }
-    if((state == ST_FOLLOW || state == ST_APPROACH || state == ST_BOOT) && RoadStop())
+    if((state == ST_FOLLOW || state == ST_APPROACH || state == ST_BOOT || IsForwardSignState(state)) && RoadStop())
         return (const u8 *)"BAR";
     if(state != ST_WAIT && camera_mode != command_mode) return (const u8 *)"SYNC";
     if(test_mode && state == ST_FOLLOW) return (const u8 *)"TEST";
     if(test_mode && state == ST_APPROACH) return (const u8 *)"READ";
+    if(state == ST_LEFT_ADVANCE || state == ST_RIGHT_ADVANCE ||
+       state == ST_TURN_LEFT || state == ST_TURN_RIGHT)
+    {
+        static u8 progress[] = "L 00/10";
+        uint8_t turning = state == ST_TURN_LEFT || state == ST_TURN_RIGHT;
+        unsigned int value = (unsigned int)Clamp(turning ?
+            AbsF(Angle(yaw_deg-action_yaw)) : action_x*100.0f,0.0f,99.0f);
+        progress[0] = (state == ST_LEFT_ADVANCE || state == ST_TURN_LEFT) ? 'L' : 'R';
+        progress[2] = (u8)('0'+value/10U);
+        progress[3] = (u8)('0'+value%10U);
+        progress[5] = turning ? '9' : '1';
+        return progress;
+    }
     return names[state < sizeof(names)/sizeof(names[0]) ? state : ST_ERROR];
 }

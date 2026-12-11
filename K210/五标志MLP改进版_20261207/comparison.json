@@ -1,0 +1,115 @@
+{
+  "baseline": {
+    "targets": {
+      "1": 129,
+      "3": 92,
+      "0": 10,
+      "2": 55,
+      "4": 110
+    },
+    "located": {
+      "1": 104,
+      "3": 32,
+      "0": 4,
+      "2": 2,
+      "4": 59
+    },
+    "correct": {
+      "1": 64,
+      "3": 4,
+      "0": 3,
+      "2": 0,
+      "4": 33
+    },
+    "wrong_outputs": {
+      "0": 205,
+      "2": 50,
+      "3": 1,
+      "1": 14,
+      "4": 1
+    },
+    "total_targets": 396,
+    "total_correct": 104,
+    "wrong_frames": 271,
+    "frames": 390
+  },
+  "improved": {
+    "targets": {
+      "1": 129,
+      "3": 92,
+      "0": 10,
+      "2": 55,
+      "4": 110
+    },
+    "located": {
+      "1": 115,
+      "3": 90,
+      "0": 10,
+      "2": 42,
+      "4": 108
+    },
+    "correct": {
+      "1": 110,
+      "3": 73,
+      "0": 10,
+      "2": 39,
+      "4": 104
+    },
+    "wrong_outputs": {
+      "2": 8,
+      "3": 5,
+      "0": 4,
+      "1": 7
+    },
+    "total_targets": 396,
+    "total_correct": 336,
+    "wrong_frames": 24,
+    "frames": 390
+  },
+  "repaired_images": 27,
+  "export_error": 1.150421250484257e-07,
+  "training_counts": {
+    "0": 16767,
+    "1": 14569,
+    "5": 3305,
+    "2": 6558,
+    "3": 6693,
+    "4": 446
+  },
+  "iterations": 181,
+  "evaluation": "Desktop LAB connected-component approximation, identical shared filtering/features/classifier and one-winner decision. Not a hardware test. Same repaired labels for baseline and revision. Development comparison, not untouched independent validation.",
+  "before_complete_box_selection": {
+    "targets": {
+      "1": 129,
+      "3": 92,
+      "0": 10,
+      "2": 55,
+      "4": 110
+    },
+    "located": {
+      "1": 115,
+      "3": 90,
+      "0": 10,
+      "2": 42,
+      "4": 108
+    },
+    "correct": {
+      "1": 110,
+      "3": 72,
+      "0": 10,
+      "2": 34,
+      "4": 100
+    },
+    "wrong_outputs": {
+      "2": 14,
+      "0": 8,
+      "1": 8,
+      "3": 4
+    },
+    "total_targets": 396,
+    "total_correct": 326,
+    "wrong_frames": 34,
+    "frames": 390
+  },
+  "selection": "probability * candidate area ** .35, applied without ground-truth access"
+}

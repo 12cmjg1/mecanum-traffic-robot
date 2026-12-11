@@ -1,0 +1,14 @@
+{
+  "frames": 18,
+  "classes": [
+    "LEFT",
+    "RIGHT",
+    "YIELD",
+    "STOP",
+    "STRAIGHT"
+  ],
+  "three_frame_confirmation": "passed",
+  "gap_200ms": "passed",
+  "class_switch": "passed",
+  "note": "Delivered file executed on desktop shim; not K210 hardware or frame-rate validation."
+}

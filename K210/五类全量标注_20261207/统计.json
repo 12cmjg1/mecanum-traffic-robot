@@ -1,0 +1,16 @@
+{
+  "total": 1272,
+  "classes": {
+    "forward_left": 275,
+    "forward_right": 285,
+    "yield": 269,
+    "stop": 271,
+    "straight": 172
+  },
+  "sources": {
+    "manual_preserved": 435,
+    "manual_empty_preserved": 5,
+    "new_auto_box": 546,
+    "new_unresolved": 286
+  }
+}

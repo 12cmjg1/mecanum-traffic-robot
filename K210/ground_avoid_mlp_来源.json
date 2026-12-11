@@ -1,0 +1,9 @@
+{
+  "sources": {
+    "D:\\Documents\\个人资料\\方案设计与作业提交\\自动化实训\\最终设计\\K210\\颜色形状视觉测试\\ground_avoid_drive.py": "961890d69ac8503e48a0a9b688f8ebf3fc91c596cc01adb0104c57419f9d8930",
+    "D:\\Documents\\xwechat_files\\wxid_eavrfwxy49o422_4d7f\\msg\\file\\2026-12\\k210识别": "c852f5813be4340f6b10af750ff9fbfaf35d521f94ffc4f5127c382dcfd88dfc",
+    "D:\\Documents\\个人资料\\方案设计与作业提交\\自动化实训\\最终设计\\K210\\五标志MLP改进版_20261207\\sign_mlp_v2.bin": "0f67565f48a994d58b90834cfe8fd4916c0e8cb763c5b6ca9972a85810b180fc"
+  },
+  "output_sha256": "53060ab8407d1b163b86d54177455062214e24e59959b7658260abccaaa1c7ec",
+  "note": "New independent root file. Original files unchanged. Road behavior preserved, no new horizontal-stop behavior."
+}

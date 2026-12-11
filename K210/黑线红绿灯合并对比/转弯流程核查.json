@@ -1,0 +1,12 @@
+{
+  "turn_approach_m": 0.3,
+  "source_checks": [
+    "left and right advance before turning",
+    "active phases bypass sign reception",
+    "red/obstacle/link gate before motion",
+    "black bar pause before action timer",
+    "edge correction on forward sign phases",
+    "state display labels aligned"
+  ],
+  "verification": "Source structural checks only. No dynamic firmware execution, compilation, or hardware test."
+}
